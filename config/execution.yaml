@@ -1,0 +1,7 @@
+browser: chrome
+headless: false
+implicit_wait: 5
+explicit_wait: 20
+capture_screenshot_on_failure: true
+close_browser_on_teardown: true
+window_maximize: true

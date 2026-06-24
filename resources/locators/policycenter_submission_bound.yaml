@@ -1,0 +1,4 @@
+submission_bound_header: "//div[@id='JobComplete-JobCompleteScreen-ttlBar']/div[1]/div"
+account_number_text: "//div[@id='JobComplete-JobWizardInfoBar-AccountNumber']/div[2]"
+policy_number_text: "//div[@id='JobComplete-JobWizardInfoBar-PolicyNumber']/div[2]"
+policy_number_link: "//div[@id='JobComplete-JobCompleteScreen-JobCompleteDV-ViewPolicy']/div/div/div[2]"

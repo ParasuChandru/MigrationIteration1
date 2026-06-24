@@ -1,0 +1,2 @@
+create_account_header: "//span[@id='CreateAccount:CreateAccountScreen:ttlBar' or contains(@id,'ttlBar')]"
+update_button: "//div[@id='CreateAccountForContact-CreateAccountScreen-Update']/descendant::div[4]"

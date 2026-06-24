@@ -1,0 +1,6 @@
+quote_header: "//div[@id='SubmissionWizard-SubmissionWizard_QuoteScreen-ttlBar' or @id='PolicyFile_Pricing-PolicyFile_PricingScreen-0' or @id='PolicyChangeWizard-PolicyChangeWizard_QuoteScreen-ttlBar']/div[1]/div"
+bind_options_button: "//div[@id='SubmissionWizard-SubmissionWizard_QuoteScreen-JobWizardToolbarButtonSet-BindOptions']/div[1]"
+issue_policy_option: "//div[@class='gw-label' and text()='Issue Policy' or @aria-label='Issue Policy']"
+ok_button: "//div[text()='OK']"
+finish_quote_button: "//div[contains(@id,'Wizard_QuoteScreen-JobWizardToolbarButtonSet-QuoteTypeToolbarButtonSet-FinishQuote')]/div"
+create_quote_button: "//div[@id='SubmissionWizard-SubmissionWizard_QuoteScreen-CreateQuoteWithSMS']/div"

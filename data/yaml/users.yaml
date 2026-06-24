@@ -1,0 +1,4 @@
+users:
+  policycenter:
+    username_env: PC_USERNAME
+    password_env: PC_PASSWORD

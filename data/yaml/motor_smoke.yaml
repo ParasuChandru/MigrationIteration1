@@ -1,0 +1,51 @@
+scenario: PC_Motor_SmokeTest_Motor_CreatePolicyUsingAnnualBillingType
+legacy_sources:
+  testcase_workbook: repo/SeleniumForMig/test-automation/TOIVO_TestAutomation/TestData/LT/MASTER/MOTOR/PC_Motor_Testdata.xlsx
+  credentials_workbook: repo/SeleniumForMig/test-automation/TOIVO_TestAutomation/TestData/ApplicationsHub.xlsx
+credentials:
+  username: ""
+  password: ""
+application:
+  code: PC
+  environment: SIT1
+account:
+  first_name: AUTOMATED_FIRSTNAME
+  last_name: AUTOMATED_LASTNAME
+  search_type: From Address Book
+  eid: 122676325373
+metadata:
+  testcase_id: ART6-159346,GWDEV-117524
+  insurance_type: Motor Insurance
+  account_type: From Address Book
+  installment_plan: Yearly
+  quote_bind_type: Issue Policy
+policy:
+  effective_date_offset_days: -6
+  salesperson_id: 03984Q
+vehicle:
+  registration_number: HVG-300
+  details_block: |
+    Registration number:-HVG-300
+    Start of usage date:--17
+  details:
+    kilometers_in_year: Maximum 5000 km
+    start_of_usage_date_offset_days: -17
+  secondary_details_block: |
+    Kilometers in year:-Maximum 5000 km
+  coverage_proposal: Comprehensive insurance
+vehicle_roles:
+  details_block: |
+    Is the owner or holder the primary user of the vehicle?:-Yes
+    Are there any under 24-years old person driving the car?:-No
+    Is the vehicle financed or leased?:-No
+    Ownership Model:-Other
+  owner_or_holder_is_primary_user: Yes
+  under_24_driver_present: No
+  vehicle_financed_or_leased: No
+  ownership_model: Other
+bonus:
+  permission_to_use_vvh: No
+tdm:
+  company: LocalTapiola
+  consumed_flag: N
+  language_filter: "AND Language = 'English'"

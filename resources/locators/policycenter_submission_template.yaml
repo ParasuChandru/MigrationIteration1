@@ -1,0 +1,3 @@
+submission_bound_policy_number: "//div[@id='JobComplete-JobWizardInfoBar-PolicyNumber']/div[2]"
+submission_bound_account_number: "//div[@id='JobComplete-JobWizardInfoBar-AccountNumber']/div[2]"
+submission_bound_policy_link: "//div[@id='JobComplete-JobCompleteScreen-JobCompleteDV-ViewPolicy']/div/div/div[2]"

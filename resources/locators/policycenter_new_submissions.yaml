@@ -1,0 +1,3 @@
+new_submissions_header: "//div[@class='gw-TitleBar--title' and text()='New Submissions']"
+insurance_type_prefix: "//td[2]/descendant::div[text()='"
+insurance_type_suffix: "']/ancestor::td/preceding-sibling::td/descendant::div[text()='Select']/.."

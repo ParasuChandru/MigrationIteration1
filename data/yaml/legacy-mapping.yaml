@@ -1,0 +1,41 @@
+excel_to_yaml_mapping:
+  - excel_sheet: Credentials
+    excel_column: LT_Username
+    java_usage: Authentication_AUTOIT, AuthenticateLogin
+    yaml_path: users.policycenter.username_env
+  - excel_sheet: Credentials
+    excel_column: LT_Password
+    java_usage: Authentication_AUTOIT, AuthenticateLogin
+    yaml_path: users.policycenter.password_env
+  - excel_sheet: LT_ApplicationURLParameters
+    excel_column: ApplicationsToRunWRTEnvironment / URLTobeUsed
+    java_usage: BrowserSetUp
+    yaml_path: environments.applications
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: AccountType
+    java_usage: CreateNewAccount
+    yaml_path: metadata.account_type
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: InsuranceType
+    java_usage: Click_SelectButton
+    yaml_path: metadata.insurance_type
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: PolicyEffectivedate
+    java_usage: ProvidePastCurrentOrFutureDate
+    yaml_path: policy.effective_date_offset_days
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: MotorVehicleRegNumber
+    java_usage: testlabels
+    yaml_path: vehicle.registration_number
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: MotorVehicleDetails
+    java_usage: testlabels
+    yaml_path: vehicle.details
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: CoverageProposal
+    java_usage: SelectCoverageProposal
+    yaml_path: vehicle.coverage_proposal
+  - excel_sheet: ApplicationLevelTestData
+    excel_column: VehicleRolesDetails
+    java_usage: testlabels
+    yaml_path: vehicle_roles

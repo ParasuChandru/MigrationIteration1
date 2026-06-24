@@ -1,0 +1,2 @@
+policy_review_header: "//div[@id='SubmissionWizard-SubmissionWizard_PolicyReviewScreen-ttlBar']/div[1]/div"
+rate_button: "//div[contains(@id,'ToolbarButtonSet-QuoteTypeToolbarButtonSet-Rate')]/div"

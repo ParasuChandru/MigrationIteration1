@@ -1,0 +1,4 @@
+payment_page_header: "//div[@id='SubmissionWizard-SubmissionWizardPayment_LTScreen-ttlBar']/div[1]/div"
+payment_plan_rows_prefix: "//div[contains(@id,'BillingAdjustments_LTDV-0')]/descendant::tr["
+payment_plan_cell_middle: "]/descendant::td["
+payment_plan_cell_suffix: "]/div"

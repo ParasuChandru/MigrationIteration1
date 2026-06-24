@@ -1,0 +1,6 @@
+summary_validation:
+  expected_summary_header: Summary
+  capture_identifiers: true
+  validate_policy_number_presence: true
+  validate_account_number_presence: true
+  logout_after_validation: true

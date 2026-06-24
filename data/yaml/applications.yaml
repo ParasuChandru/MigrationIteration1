@@ -1,0 +1,7 @@
+applications:
+  LT:
+    environment: SIT1
+    current_user_type: _A1-EXT-LABBICH
+  database:
+    username_env: DB_USERNAME
+    password_env: DB_PASSWORD

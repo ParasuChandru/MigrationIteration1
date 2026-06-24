@@ -1,0 +1,3 @@
+login_username: "//input[@name='Login-LoginScreen-LoginDV-username']"
+login_password: "//input[@name='Login-LoginScreen-LoginDV-password']"
+login_button: "//div[text()='Log In']"

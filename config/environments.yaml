@@ -1,0 +1,11 @@
+default_environment: SIT1
+applications:
+  PC:
+    SIT1: http://sitpc1.lahitapiola.fi/policycenter/PolicyCenter.do
+    SIT3: http://sitpc3.lahitapiola.fi/policycenter/PolicyCenter.do
+  BC:
+    SIT1: http://sitbc1.lahitapiola.fi/billingcenter/BillingCenter.do
+  CC:
+    SIT1: http://sitcc1.lahitapiola.fi/claimcenter/ClaimCenter.do
+  CM:
+    SIT1: http://sitab1.lahitapiola.fi/contactmanager/ContactManager.do

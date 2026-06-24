@@ -1,0 +1,9 @@
+run_modes:
+  PC_Motor_SmokeTest_Motor_CreatePolicyUsingAnnualBillingType:
+    enabled: true
+    browsers:
+      firefox: true
+      chrome: true
+      ie: true
+      headless: true
+      msedge: true
